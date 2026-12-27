@@ -1,0 +1,9 @@
+# Common Ground Evidence Desk
+
+This site is a local, educational demo for reviewing mock community moderation evidence.
+
+- No live community, account, or moderation data is connected.
+- `queryEvidenceTelemetry` and `compareBanTimeline` are read-only mock-data tools.
+- `draftCommunityAppeal` only prepares a local draft after a person approves the request.
+- Tool arguments are validated, and untrusted evidence text is sanitized before display or inclusion in a draft.
+- See `/robots.txt` for crawler guidance.
